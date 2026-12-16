@@ -39,7 +39,7 @@ network_health_monitor/
 ├── manage.py                  # Django management script
 └── requirements.txt           # Project dependencies
 
-Local Setup & Installation
+##Local Setup & Installation
 
 1. Clone the repository:
 
@@ -84,4 +84,4 @@ Open http://127.0.0.1:8000/ in your browser to access the dashboard.
 Author
 **Parth Shaileshkumar Patel**
   --> GitHub: @PatelParth2310
-  --> LinkedIn: Parth Patel
+  --> LinkedIn:https://www.linkedin.com/in/parthpatel2310/
